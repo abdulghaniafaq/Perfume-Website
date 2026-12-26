@@ -11,7 +11,7 @@ window.SITE = {
   locale: "en-IN",
 
   // Shown in the footer and the terms. Update whenever you refresh prices.
-  pricesUpdated: "November 2026",
+  pricesUpdated: "December 2026",
 
   contact: {
     // Digits only, with country code, no "+" or spaces.
